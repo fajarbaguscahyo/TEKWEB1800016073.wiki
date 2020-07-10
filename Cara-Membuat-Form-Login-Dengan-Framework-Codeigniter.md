@@ -2,8 +2,7 @@ Welcome to the TEKWEB1800016073 wiki!
 *  Untuk dapat menjalankan fungsi operasi dari login ini yang anda butuhkan adalah sebuah table admin di dalam database, username dan password yang nantinya akan di tampung pada table ini. Sekarang anda buatkan terlebih dahulu database dengan nama 'ngulikode' dan membuat table dengan nama USER. yang berisikan tiga column, yaitu id, username, dan password. Agar lebih cepat anda bisa import saja sql dibawah ini. jangan lupa membuat databasenya terlebih dahulu dengan nama 'ngulikode'
 *  1.pertama kali kita dapat mendownload codeigniter
 ![6](https://user-images.githubusercontent.com/62321614/87108762-3561ca80-c28d-11ea-83fa-407bd1f3763c.PNG)
-![7](https://user-images.githubusercontent.com/62321614/87108773-3b57ab80-c28d-11ea-8778-910dda01629f.PNG)
-![8](https://user-images.githubusercontent.com/62321614/87108783-414d8c80-c28d-11ea-91a8-c62e028402bd.PNG)
+
 *  2.nyalakan xampp agar kita dapat mengakses locallhost nya untuk mengakses locallhot nya dengan "CMD"       
 ![Capture](https://user-images.githubusercontent.com/62321614/87108070-97b9cb80-c28b-11ea-8d26-03e0c70389ea.PNG)
 
